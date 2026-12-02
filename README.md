@@ -1,8 +1,8 @@
 # btc-race-24h-20261201-1800 v6
 
-![dev PnL](https://img.shields.io/badge/dev%20PnL-%24105.15-brightgreen)
-![live median](https://img.shields.io/badge/live%20median%20(10%20scen)-%2B%2421.36-brightgreen)
-![worst case](https://img.shields.io/badge/worst%20case-%E2%88%92%242.35-brightgreen)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/mekzibnn/btc-race-24h-v6/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/mekzibnn/btc-race-24h-v6/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A6+ live engine + evolved dev schedule for the make.fun 24h BTC race.
 
